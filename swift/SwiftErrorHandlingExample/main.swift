@@ -7,18 +7,12 @@
 
 import Foundation
 
-struct ClientUpgradeRequiredError: Error {}
-
-func someFunction(clientAppVersion: Int) throws(ClientUpgradeRequiredError) -> String {
-    if (clientAppVersion < 2) {
-        throw ClientUpgradeRequiredError()
-    }
-    return "Some result"
-}
-
 do {
-    let result = try someFunction(clientAppVersion: 2)
+    let result = try someFunction(clientAppVersion: 1)
     print("Success: \(result)")
-} catch {
+} catch is ClientUpgradeRequiredError {
     print("Error: This version of the app is no longer supported. Please upgrade to the latest version.")
+} catch {
+    print("Error: Something went wrong. Please try again.")
 }
+
