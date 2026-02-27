@@ -8,8 +8,14 @@ typedef NS_ENUM(NSInteger, APIErrorCode) {
     APIErrorCodeClientUpgradeRequired = 1001,
 };
 
-NSString * _Nullable SomeFunction(int clientAppVersion, NSError ** _Nullable error);
+@interface Demo : NSObject
 
-BOOL IsClientUpgradeRequiredError(NSError * _Nonnull error);
++ (NSString * _Nullable)someFunctionWithClientAppVersion:(NSInteger)clientAppVersion
+                                                   error:(NSError * _Nullable * _Nullable)error;
+
++ (BOOL)isClientUpgradeRequiredError:(NSError * _Nonnull)error;
+
+@end
 
 NS_ASSUME_NONNULL_END
+

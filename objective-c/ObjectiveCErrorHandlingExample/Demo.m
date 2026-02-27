@@ -2,7 +2,10 @@
 
 NSString * const APIErrorDomain = @"API";
 
-NSString * _Nullable SomeFunction(int clientAppVersion, NSError ** _Nullable error) {
+@implementation Demo
+
++ (NSString * _Nullable)someFunctionWithClientAppVersion:(NSInteger)clientAppVersion
+                                                   error:(NSError * _Nullable * _Nullable)error {
     if (clientAppVersion < 2) {
         if (error) {
             *error = [NSError errorWithDomain:APIErrorDomain
@@ -14,7 +17,8 @@ NSString * _Nullable SomeFunction(int clientAppVersion, NSError ** _Nullable err
     return @"Some result";
 }
 
-BOOL IsClientUpgradeRequiredError(NSError * _Nonnull error) {
++ (BOOL)isClientUpgradeRequiredError:(NSError * _Nonnull)error {
     return [error.domain isEqualToString:APIErrorDomain] && error.code == APIErrorCodeClientUpgradeRequired;
-    
 }
+
+@end
