@@ -19,7 +19,7 @@ int main(int argc, const char * argv[]) {
         } else {
             NSLog(@"Error: Something went wrong.");
         }
-        return EXIT_FAILURE;
+        return EXIT_SUCCESS;
     }
     
     NSLog(@"Success: %@", result);
