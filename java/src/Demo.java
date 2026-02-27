@@ -4,7 +4,7 @@ public class Demo {
         if (clientAppVersion < 2) {
             throw new ClientUpgradeRequiredException();
         } else {
-            return "Some result";
+            return "Some value";
         }
     }
 }
