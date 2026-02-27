@@ -15,9 +15,9 @@ int main(int argc, const char * argv[]) {
     
     if (error) {
         if ([error isClientUpgradeRequiredError]) {
-            NSLog(@"Error: Client upgrade required.");
+            NSLog(@"Error: This version of the app is no longer supported. Please upgrade to the latest version.");
         } else {
-            NSLog(@"Error: Something went wrong.");
+            NSLog(@"Error: Something went wrong. Please try again.");
         }
         return EXIT_SUCCESS;
     }
