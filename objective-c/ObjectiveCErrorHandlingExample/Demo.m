@@ -17,8 +17,12 @@ NSString * const APIErrorDomain = @"API";
     return @"Some result";
 }
 
-+ (BOOL)isClientUpgradeRequiredError:(NSError * _Nonnull)error {
-    return [error.domain isEqualToString:APIErrorDomain] && error.code == APIErrorCodeClientUpgradeRequired;
+@end
+
+@implementation NSError (Demo)
+
+- (BOOL)isClientUpgradeRequiredError {
+    return [self.domain isEqualToString:APIErrorDomain] && self.code == APIErrorCodeClientUpgradeRequired;
 }
 
 @end

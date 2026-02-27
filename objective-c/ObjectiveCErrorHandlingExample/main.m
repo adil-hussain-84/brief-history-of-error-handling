@@ -14,7 +14,7 @@ int main(int argc, const char * argv[]) {
     NSString *result = [Demo someFunctionWithClientAppVersion:1 error:&error];
     
     if (error) {
-        if ([Demo isClientUpgradeRequiredError:error]) {
+        if ([error isClientUpgradeRequiredError]) {
             NSLog(@"Error: Client upgrade required.");
         } else {
             NSLog(@"Error: Something went wrong.");

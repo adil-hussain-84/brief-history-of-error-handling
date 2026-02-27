@@ -13,7 +13,11 @@ typedef NS_ENUM(NSInteger, APIErrorCode) {
 + (NSString * _Nullable)someFunctionWithClientAppVersion:(NSInteger)clientAppVersion
                                                    error:(NSError * _Nullable * _Nullable)error;
 
-+ (BOOL)isClientUpgradeRequiredError:(NSError * _Nonnull)error;
+@end
+
+@interface NSError (Demo)
+
+- (BOOL)isClientUpgradeRequiredError;
 
 @end
 
