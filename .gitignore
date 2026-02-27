@@ -1,9 +1,6 @@
 # General folders
-/.idea
-/.gradle
-/captures
-/out
-/projectFilesBackup*
+.idea
+.gradle
 
 # General files
 .DS_Store
@@ -11,14 +8,8 @@ local.properties
 *.iml
 
 # Build folders
-/.build
-/build
-/objective-c/build
-/java/build
+build
+out
 
 # iOS workspace folders
 xcuserdata
-/apple/Index/
-/apple/Pods/
-/apple/.idea
-/apple/.ruby-version
