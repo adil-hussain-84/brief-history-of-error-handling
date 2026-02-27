@@ -8,11 +8,11 @@
 import Foundation
 
 do {
-    let result = try someFunction(clientAppVersion: 1)
+    let result = try someFunction(clientAppVersion: 2)
     print("Success: \(result)")
-} catch is ClientUpgradeRequiredError {
-    print("Error: This version of the app is no longer supported. Please upgrade to the latest version.")
 } catch {
-    print("Error: Something went wrong. Please try again.")
+    switch error {
+    case .clientUpgradeRequired:
+        print("Error: This version of the app is no longer supported. Please upgrade to the latest version.")
+    }
 }
-

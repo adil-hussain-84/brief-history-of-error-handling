@@ -7,11 +7,13 @@
 
 import Foundation
 
-struct ClientUpgradeRequiredError: Error {}
+enum DemoError: Error {
+    case clientUpgradeRequired
+}
 
-func someFunction(clientAppVersion: Int) throws(ClientUpgradeRequiredError) -> String {
+func someFunction(clientAppVersion: Int) throws(DemoError) -> String {
     if (clientAppVersion < 2) {
-        throw ClientUpgradeRequiredError()
+        throw .clientUpgradeRequired
     }
     return "Some result"
 }
