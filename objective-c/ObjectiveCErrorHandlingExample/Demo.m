@@ -14,7 +14,7 @@ NSString * const APIErrorDomain = @"API";
         }
         return nil;
     }
-    return @"Some result";
+    return @"Some value";
 }
 
 @end

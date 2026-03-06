@@ -11,7 +11,7 @@
 int main(int argc, const char * argv[]) {
     NSError *error = nil;
     
-    NSString *result = [Demo someFunctionWithClientAppVersion:1 error:&error];
+    NSString *value = [Demo someFunctionWithClientAppVersion:2 error:&error];
     
     if (error) {
         if ([error isClientUpgradeRequiredError]) {
@@ -22,6 +22,6 @@ int main(int argc, const char * argv[]) {
         return EXIT_SUCCESS;
     }
     
-    NSLog(@"Success: %@", result);
+    NSLog(@"Success: %@", value);
     return EXIT_SUCCESS;
 }
