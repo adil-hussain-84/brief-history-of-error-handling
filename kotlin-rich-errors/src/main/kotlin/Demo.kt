@@ -1,6 +1,6 @@
 package org.example
 
-//error class ClientUpgradeRequiredError
+//error object ClientUpgradeRequiredError
 
 //fun someFunction(clientAppVersion: Int): String | ClientUpgradeRequiredError {
 //    return if (clientAppVersion < 2) {
