@@ -8,8 +8,8 @@
 import Foundation
 
 do {
-    let result = try someFunction(clientAppVersion: 2)
-    print("Success: \(result)")
+    let value = try someFunction(clientAppVersion: 2)
+    print("Success: \(value)")
 } catch {
     switch error {
     case .clientUpgradeRequired:

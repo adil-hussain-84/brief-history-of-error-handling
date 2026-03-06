@@ -15,5 +15,5 @@ func someFunction(clientAppVersion: Int) throws(DemoError) -> String {
     if (clientAppVersion < 2) {
         throw .clientUpgradeRequired
     }
-    return "Some result"
+    return "Some value"
 }
